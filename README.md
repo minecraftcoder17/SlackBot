@@ -1,7 +1,7 @@
 # SlackBot
 slack welcomer bot for Hack Club Advent
 
-To use, join #artefictional-personal-channel
+On slack at #artefictional-personal-channel
 
 Text triggers : "artefiction", ":wave:", ":3"
 
